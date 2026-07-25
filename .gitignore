@@ -1,0 +1,28 @@
+# Machine-specific management links and source checkouts
+/.codex/
+/active-global-skills/
+/codex-native-skills/
+/global-prompts/
+/local-skills/
+/openspec/
+/projects/
+/sources/
+
+# Generated dependencies and runtime artifacts
+**/.venv/
+**/node_modules/
+**/ms-playwright/
+**/__pycache__/
+**/.cache/
+**/build/
+**/dist/
+*.log
+*.pyc
+*.pyo
+runtime-state.json
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
